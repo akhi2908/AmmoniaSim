@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [akhi2908/ProcessSimulator](https://github.com/akhi2908/ProcessSimulator) (folder `AmmoniaSim/`), with its full history. This repository is archived and no longer updated.
+
 # AmmoniaSim
 
 Simulated plant-historian data from a generic ammonia synthesis loop, for building and testing root cause
